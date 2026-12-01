@@ -1,0 +1,1 @@
+window.addEventListener("DOMContentLoaded",()=>{const n=document.querySelector('#verify_your_number_modal a[href="/desktop/profile"]');n&&(n.href="/profile")});
